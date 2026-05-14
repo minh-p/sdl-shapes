@@ -1,0 +1,9 @@
+#+title: Readme
+* Project Status
+It's currently in progress!
+* Purpose
+C++ Project that uses SDL-3 to render out single geometric shapes like triangle, square, circle, and smiley face.
+* Self-Affirmation
+1. Create this project without looking at official tutorials and only at the SDL3 reference pages.
+2. Limit AI usage even for setting up tools like CMake, shaders, etc.
+3. TLDR: figuring stuff out like based programmer would.
